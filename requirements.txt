@@ -1,0 +1,11 @@
+# 구현/계산
+numpy>=1.21
+# 시각화
+matplotlib>=3.4
+seaborn>=0.11
+# 노트북 실행
+jupyter>=1.0
+nbconvert>=6.0
+ipykernel>=6.0
+# 테스트
+pytest>=7.0
