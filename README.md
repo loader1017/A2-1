@@ -16,6 +16,8 @@ AI 모델의 학습 과정을 떠받치는 수학을 **NumPy로 직접 계산·�
 
 보너스 과제(Adam, Newton Method, 정보 이론)는 범위에서 제외했습니다.
 
+> 📘 수학을 몰라도 이해할 수 있는 비유 중심 설명은 [`EASY_GUIDE.md`](EASY_GUIDE.md), 동료평가용 상세 설명과 예상 질문은 [`PEER_REVIEW_GUIDE.md`](PEER_REVIEW_GUIDE.md)에 있습니다.
+
 ## 2. 디렉토리 구조
 
 ```
